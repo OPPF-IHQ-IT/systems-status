@@ -41,11 +41,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/membership.oppf.org.ico",
     "slug": "membership-data-i-mis",
     "status": "down",
-    "uptime": "99.86%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.86%",
+    "uptime": "99.76%",
+    "uptimeDay": "95.32%",
+    "uptimeWeek": "99.33%",
+    "uptimeMonth": "99.85%",
+    "uptimeYear": "99.76%",
     "time": 291,
     "timeDay": 139,
     "timeWeek": 237,
@@ -53,7 +53,7 @@
     "timeYear": 291,
     "dailyMinutesDown": {
       "2026-10-28": 87,
-      "2026-12-08": 0
+      "2026-12-08": 67
     }
   },
   {
