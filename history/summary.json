@@ -40,21 +40,21 @@
     "url": "https://membership.oppf.org/readyz/imis",
     "icon": "https://icons.duckduckgo.com/ip3/membership.oppf.org.ico",
     "slug": "membership-data-i-mis",
-    "status": "down",
-    "uptime": "99.41%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "96.97%",
-    "uptimeMonth": "99.30%",
-    "uptimeYear": "99.41%",
+    "status": "up",
+    "uptime": "99.36%",
+    "uptimeDay": "97.57%",
+    "uptimeWeek": "96.63%",
+    "uptimeMonth": "99.22%",
+    "uptimeYear": "99.36%",
     "time": 288,
-    "timeDay": 202,
-    "timeWeek": 261,
-    "timeMonth": 279,
+    "timeDay": 235,
+    "timeWeek": 264,
+    "timeMonth": 280,
     "timeYear": 288,
     "dailyMinutesDown": {
       "2026-10-28": 87,
       "2026-12-08": 305,
-      "2026-12-11": 0
+      "2026-12-11": 35
     }
   },
   {
@@ -64,7 +64,7 @@
     "slug": "member-portal",
     "status": "up",
     "uptime": "99.97%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
@@ -74,7 +74,8 @@
     "timeMonth": 881,
     "timeYear": 1037,
     "dailyMinutesDown": {
-      "2026-10-28": 87
+      "2026-10-28": 87,
+      "2026-12-11": 0
     }
   },
   {
