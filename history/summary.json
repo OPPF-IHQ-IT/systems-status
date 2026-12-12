@@ -42,9 +42,9 @@
     "slug": "membership-data-i-mis",
     "status": "up",
     "uptime": "99.38%",
-    "uptimeDay": "99.68%",
-    "uptimeWeek": "96.58%",
-    "uptimeMonth": "99.21%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "96.63%",
+    "uptimeMonth": "99.22%",
     "uptimeYear": "99.38%",
     "time": 297,
     "timeDay": 478,
@@ -54,8 +54,7 @@
     "dailyMinutesDown": {
       "2026-10-28": 87,
       "2026-12-08": 305,
-      "2026-12-11": 35,
-      "2026-12-12": 5
+      "2026-12-11": 35
     }
   },
   {
@@ -64,11 +63,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/members.oppf.org.ico",
     "slug": "member-portal",
     "status": "up",
-    "uptime": "99.11%",
+    "uptime": "99.10%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "78.19%",
-    "uptimeMonth": "94.98%",
-    "uptimeYear": "99.11%",
+    "uptimeWeek": "78.12%",
+    "uptimeMonth": "94.97%",
+    "uptimeYear": "99.10%",
     "time": 1033,
     "timeDay": 944,
     "timeWeek": 859,
@@ -76,7 +75,7 @@
     "timeYear": 1033,
     "dailyMinutesDown": {
       "2026-10-28": 87,
-      "2026-12-12": 830,
+      "2026-12-12": 837,
       "2026-12-11": 1369
     }
   },
